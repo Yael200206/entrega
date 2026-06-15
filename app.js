@@ -9,8 +9,7 @@ dotenv.config();
 mongoose.connect(process.env.url)
   .then(() => {
       console.log('Conexión exitosa');
-      Alumnos(); // Llamamos a la función aquí, una vez conectados
-  })
+      Alumnos(); })
   .catch((err) => console.error(err));
 
 const app = express();
